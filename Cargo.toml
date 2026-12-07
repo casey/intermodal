@@ -7,7 +7,6 @@ categories = ["command-line-utilities"]
 default-run = "imdl"
 edition.workspace = true
 exclude = ["/book", "/www"]
-homepage = "https://github.com/casey/intermodal"
 keywords = ["p2p", "sharing", "bittorrent", "torrent"]
 license.workspace = true
 readme = "README.md"
@@ -80,6 +79,7 @@ temptree = "0.2.0"
 
 [lints.clippy]
 all = { level = "deny", priority = -1 }
+assert_is_empty = "allow"
 float_cmp = "allow"
 format_collect = "allow"
 ignore_without_reason = "allow"
